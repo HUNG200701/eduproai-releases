@@ -1,1 +1,5 @@
-
+{
+  "version": "1.2.0",
+  "download_url": "https://github.com/<TEN-TAI-KHOAN-GITHUB>/eduproai-releases/releases/download/v1.2.0/EduProAI_Setup.exe",
+  "notes": "Phiên bản phát hành chính thức đầu tiên của EduProAI."
+}
