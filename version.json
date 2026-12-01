@@ -1,7 +1,7 @@
 {
-  "version": "1.2.7",
-  "release_date": "01/12/2026 14:50:42",
-  "download_url": "https://github.com/HUNG200701/eduproai-releases/releases/download/v1.2.7/EduProAI_Setup.exe",
-  "sha256": "DF8EAED1C036B7FDE49D9E83ED49A91B10DC1F8C5E9D984D5EE939E59B2A812C",
-  "notes": "Phiên bản 1.2.7 - Nâng cấp hiệu năng và tính năng EduProAI"
+  "version": "1.2.8",
+  "release_date": "01/12/2026 15:33:36",
+  "download_url": "https://github.com/HUNG200701/eduproai-releases/releases/download/v1.2.8/EduProAI_Setup.exe",
+  "sha256": "2295FF8B0BEBBDA1766112BDCBF0A7BFA831417845180C3CC83D99C2CCFC202E",
+  "notes": "Phiên bản 1.2.8 - Nâng cấp hiệu năng và tính năng EduProAI"
 }
